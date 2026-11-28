@@ -28,7 +28,7 @@
 {"@context": "https://schema.org", "@type": "Article", "headline": "ChatGPT に日記を書いても大丈夫? 個人情報と学習の設定", "description": "ChatGPT に日記や家族・仕事の相談を書くと、会話は学習に使われるのか、どれだけ残るのか。OpenAI のヘルプをもとに、学習を止める設定の場所、一時チャット、メモリ、無料版と仕事用の違い、子どもが使うときをまとめました。", "datePublished": "2026-11-28", "dateModified": "2026-11-28", "inLanguage": "ja", "author": {"@type": "Organization", "name": "Aves Inc.", "url": "https://www.aves.ltd/"}, "publisher": {"@type": "Organization", "name": "Aves Inc."}, "image": "https://linernotes.aves.ltd/assets/hero-poster.jpg", "mainEntityOfPage": "https://linernotes.aves.ltd/chatgpt-diary/"}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ChatGPT に書いた日記は、ほかの人に見られますか?", "acceptedAnswer": {"@type": "Answer", "text": "送った内容は OpenAI のサーバーに保存されます。学習に使われたくなければ設定をオフにし、残したくない会話は削除してください。"}}, {"@type": "Question", "name": "一度学習に使われた会話は、取り消せますか?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI のヘルプには、すでに学習に使われた会話を外す方法は書かれていません。設定をオフにした後の新しい会話から、学習に使われなくなります。"}}, {"@type": "Question", "name": "この記事は、どう調べましたか?", "acceptedAnswer": {"@type": "Answer", "text": "2026 年 11 月 28 日に、OpenAI のヘルプ(英語版と日本語版)、データの使い方の説明、利用規約を読みました。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ChatGPT に書いた日記は、ほかの人に見られますか?", "acceptedAnswer": {"@type": "Answer", "text": "送った内容は OpenAI のサーバーに保存されます。学習に使われたくなければ設定をオフにし、残したくない会話は削除してください。"}}, {"@type": "Question", "name": "一度学習に使われた会話は、取り消せますか?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI のヘルプには、すでに学習に使われた会話を外す方法は書かれていません。書き始める前に設定を確かめてください。"}}, {"@type": "Question", "name": "この記事は、どう調べましたか?", "acceptedAnswer": {"@type": "Answer", "text": "2026 年 11 月 28 日に、OpenAI のヘルプ(日本語版)、利用規約、エンタープライズプライバシーのページを読みました。"}}]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Liner Notes", "item": "https://linernotes.aves.ltd/"}, {"@type": "ListItem", "position": 2, "name": "ChatGPT に日記を書いても大丈夫? 個人情報と学習の設定", "item": "https://linernotes.aves.ltd/chatgpt-diary/"}]}
@@ -296,38 +296,38 @@ table.cmp tr:first-child td,table.cmp tr:first-child th{background:rgba(201,143,
 
 <main class="article">
 <p class="byline">最終確認日: 2026 年 11 月 28 日 / 書いた人: Liner Notes の開発元 Aves Inc.</p>
-<p class="lead">その日あったことを ChatGPT に書いて整理する。子どものこと、職場の人間関係、体調の相談をする。日記代わりに使う人が増えています。書いた内容がどう扱われるかを、OpenAI のヘルプとポリシーで確かめました。</p>
+<p class="lead">その日あったことを ChatGPT に書いて整理する。子どものこと、職場の人間関係、体調の相談をする。日記代わりに使う人が増えています。書いた内容がどう扱われるかを、ChatGPT を運営する OpenAI(米国)のヘルプとポリシーで確かめました。</p>
 <div class="summary"><h2>要点</h2>
-<ul><li>個人向けの ChatGPT(無料版・Plus・Pro)では、会話をモデルの学習に使う設定が、最初からオンになっています。</li><li>設定の「データコントロール」で「すべての人のためにモデルを改善する」をオフにすると、それ以降の新しい会話は学習に使われません。</li><li>オフにする前の会話を学習から外す方法は、OpenAI のヘルプには書かれていません。日記を書き始める前に設定を確かめてください。</li><li>一時チャットは学習に使われませんが、安全のために最大 30 日間保存されることがあります。</li><li>仕事用のプラン(Business・Enterprise・Edu)と、アプリが使う API は、最初から学習に使われない設定です。</li></ul>
+<ul><li>個人向けの ChatGPT(無料版・Plus・Pro)では、会話をモデルの学習に使う設定が、最初からオンになっています。</li><li>設定の「データコントロール」で「すべての人のためにモデルを改善する」をオフにできます。オンのままだと、会話や記憶した情報がモデルの改善に使われることがあります。</li><li>オフにする前の会話を学習から外す方法は、OpenAI のヘルプには書かれていません。日記を書き始める前に設定を確かめてください。</li><li>一時チャットは学習に使われませんが、安全のために最大 30 日間保存されることがあります。</li><li>仕事用のプラン(Business・Enterprise・Edu)と、アプリが使う API は、最初から学習に使われない設定です。</li></ul>
 </div>
 <h2>学習を止める手順</h2>
-<ol><li>ChatGPT のプロフィールのメニューから「設定」を開く</li><li>「データコントロール」を開く</li><li>「すべての人のためにモデルを改善する」をオフにする</li></ol>
-<p>スマホのアプリでも、設定の「データコントロール」に同じ項目があります。オフにしても、保存済みの会話は消えません。消したい会話は、別に削除します。</p>
+<ol><li>アカウントのメニューを開き、「設定」を選ぶ</li><li>「データコントロール」を選ぶ</li><li>「すべての人のためにモデルを改善する」をオフにし、「完了」を選ぶ</li></ol>
+<p>スマホのアプリでも、プロフィールのアイコンから設定を開き、「データコントロール」で同じ項目をオフにできます。オフにしても、保存済みの会話は消えません。消したい会話は、別に削除します。</p>
 <p>回答に「良い・悪い」の評価を送ると、その会話全体が学習に使われる場合があるとヘルプに書かれています。日記の会話では、評価を送らないほうが安心です。</p>
 <h2>一時チャットと、会話の削除</h2>
 <p>一時チャットは、履歴に残らず、学習にも使われません。ただし、安全のために最大 30 日間、コピーが保存されることがあります。</p>
 <p>ふつうの会話を削除すると、画面からはすぐに消え、OpenAI のシステムからは 30 日以内に消す予定とされています。法律上の義務で残す必要があるものなどは例外です。</p>
 <h2>メモリには、家族の名前も残りうる</h2>
-<p>メモリをオンにすると、ChatGPT は会話から好みや詳しい事柄を覚えます。ヘルプは、伝えた機微な情報がメモリに残ることがあると書いています。会話を消しても、そこから作られたメモリは別に残ることがあります。</p>
-<p>設定の「パーソナライズ」から、メモリに何が残っているかを確かめて消せます。子どもの名前や病気のことを書いたことがあれば、一度見ておくと安心です。</p>
+<p>メモリは、会話から好みや詳しい事柄を覚えて、答えに生かす機能です。ヘルプには、伝えた名前を覚えられること、学習の設定がオンだと記憶した情報もモデルの改善に使われることがあると書かれています。</p>
+<p>会話を削除するだけでは、その会話から作られたメモリまで消えるとは限りません。削除したメモリの記録も、安全とデバッグのために最長 30 日間残る場合があります。設定のメモリの項目から、何が残っているかを確かめて消せます。子どもの名前や病気のことを書いたことがあれば、一度見ておくと安心です。</p>
 <h2>無料版・有料版・仕事用で、何が違うか</h2>
 <div class="tbl"><table><thead><tr><th scope="col">プラン</th><th scope="col">学習に使う設定の初期値</th></tr></thead><tbody><tr><td>無料版・Plus・Pro(個人向け)</td><td>オン(自分でオフにできる)</td></tr><tr><td>Business・Enterprise・Edu(仕事用)</td><td>オフ</td></tr><tr><td>API(アプリや会社のシステムが使う)</td><td>オフ(不正利用の監視のため最大 30 日保存)</td></tr></tbody></table></div>
 <p>個人向けは、無料でも有料でも初期値は同じです。仕事の内容を相談するなら、勤め先が仕事用のプランを用意しているかを確かめてください。</p>
 <h2>子どもが ChatGPT を使うとき</h2>
-<p>利用規約では、13 歳以上(国によってはそれ以上)で、18 歳未満は親や保護者の許可が要るとされています。子どもが日記代わりに使うなら、学習の設定とメモリを一緒に確かめてください。</p>
+<p>利用規約では、13 歳以上(国によってはそれ以上)で、18 歳未満は親や保護者の許可が要るとされています。保護者は、ペアレンタルコントロールで、つないだ子どものアカウントのメモリの設定を管理できます。子どもが日記代わりに使うなら、学習の設定とメモリを一緒に確かめてください。</p>
 <h2>日記は手元に置き、渡す分だけ選ぶ</h2>
 <p>日記そのものは自分の端末に置き、AI には読ませたい部分だけを渡す方法もあります。たとえば日記アプリから Markdown で書き出し、必要な日の分だけを貼れば、何を送るかを自分で決められます。</p>
 <h2>よくある質問</h2>
 <h3>ChatGPT に書いた日記は、ほかの人に見られますか?</h3>
 <p>送った内容は OpenAI のサーバーに保存されます。学習に使われたくなければ設定をオフにし、残したくない会話は削除してください。</p>
 <h3>一度学習に使われた会話は、取り消せますか?</h3>
-<p>OpenAI のヘルプには、すでに学習に使われた会話を外す方法は書かれていません。設定をオフにした後の新しい会話から、学習に使われなくなります。</p>
+<p>OpenAI のヘルプには、すでに学習に使われた会話を外す方法は書かれていません。書き始める前に設定を確かめてください。</p>
 <h3>この記事は、どう調べましたか?</h3>
-<p>2026 年 11 月 28 日に、OpenAI のヘルプ(英語版と日本語版)、データの使い方の説明、利用規約を読みました。</p>
+<p>2026 年 11 月 28 日に、OpenAI のヘルプ(日本語版)、利用規約、エンタープライズプライバシーのページを読みました。</p>
 <h2>関連する記事</h2>
 <ul><li><a href="/ai-diary-privacy/">AI日記アプリの危険性 ― 日記の本文は、どこへ送られているか</a></li><li><a href="/voice-diary-privacy/">音声日記・文字起こしアプリの録音は、どこで文字になるのか</a></li><li><a href="/safe-diary-app/">安全な日記アプリの選び方 ― 自分で確かめる 5 つのこと</a></li></ul>
 <h2>出典</h2>
-<p class="sources"><a href="https://help.openai.com/ja-JP/articles/7730893-data-controls-faq" target="_blank" rel="noopener">データコントロールに関するよくある質問</a> ・ <a href="https://help.openai.com/en/articles/8914046-temporary-chat-faq" target="_blank" rel="noopener">Temporary chat FAQ</a> ・ <a href="https://help.openai.com/en/articles/8983778" target="_blank" rel="noopener">Chat and file retention</a> ・ <a href="https://help.openai.com/en/articles/8590148" target="_blank" rel="noopener">Memory in ChatGPT</a> ・ <a href="https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/" target="_blank" rel="noopener">How your data is used to improve model performance</a> ・ <a href="https://openai.com/policies/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> ・ <a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener">Enterprise privacy</a></p>
+<p class="sources"><a href="https://help.openai.com/ja-jp/articles/7730893-data-controls-in-chatgpt" target="_blank" rel="noopener">ChatGPT のデータ管理</a> ・ <a href="https://help.openai.com/ja-jp/articles/8590148-memory-in-chatgpt" target="_blank" rel="noopener">ChatGPT のメモリ</a> ・ <a href="https://help.openai.com/ja-jp/articles/8983778-chat-and-file-retention-in-chatgpt" target="_blank" rel="noopener">ChatGPT でのチャットとファイルの保持</a> ・ <a href="https://openai.com/ja-JP/policies/terms-of-use/" target="_blank" rel="noopener">OpenAI 利用規約</a> ・ <a href="https://openai.com/ja-JP/enterprise-privacy/" target="_blank" rel="noopener">OpenAI におけるエンタープライズプライバシー</a></p>
 </main>
 
 <section class="final" id="get" style="padding-top:60px">
