@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://linernotes.aves.ltd/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://linernotes.aves.ltd/"/>
@@ -87,7 +87,7 @@
   </url>
   <url>
     <loc>https://linernotes.aves.ltd/blog/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://linernotes.aves.ltd/blog/"/>
@@ -103,7 +103,7 @@
   </url>
   <url>
     <loc>https://linernotes.aves.ltd/blog/background-neural-engine/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://linernotes.aves.ltd/blog/background-neural-engine/"/>
@@ -119,7 +119,7 @@
   </url>
   <url>
     <loc>https://linernotes.aves.ltd/blog/asr-benchmark/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://linernotes.aves.ltd/blog/asr-benchmark/"/>
@@ -151,11 +151,27 @@
   </url>
   <url>
     <loc>https://linernotes.aves.ltd/blog/pcc-refusals/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://linernotes.aves.ltd/blog/pcc-refusals/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://linernotes.aves.ltd/en/blog/pcc-refusals/"/>
+  </url>
+  <url>
+    <loc>https://linernotes.aves.ltd/blog/on-device-diary/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://linernotes.aves.ltd/blog/on-device-diary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linernotes.aves.ltd/en/blog/on-device-diary/"/>
+  </url>
+  <url>
+    <loc>https://linernotes.aves.ltd/en/blog/on-device-diary/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://linernotes.aves.ltd/blog/on-device-diary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linernotes.aves.ltd/en/blog/on-device-diary/"/>
   </url>
   <url>
     <loc>https://linernotes.aves.ltd/en/blog/pcc-refusals/</loc>
@@ -167,7 +183,7 @@
   </url>
   <url>
     <loc>https://linernotes.aves.ltd/blog/digital-twin/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://linernotes.aves.ltd/blog/digital-twin/"/>
