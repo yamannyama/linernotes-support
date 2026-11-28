@@ -30,6 +30,10 @@
 - [音声日記・文字起こしアプリの録音は、どこで文字になるのか](https://linernotes.aves.ltd/voice-diary-privacy/): Audio Diary・Mori・Plaud・Notta・Otter・話すだけ日記・Liner Notes の録音の書き起こしの場所(端末内かクラウドか)と送り先を比較(2026-11-28)
 - [ChatGPT に日記を書いても大丈夫? 個人情報と学習の設定](https://linernotes.aves.ltd/chatgpt-diary/): 個人向け ChatGPT は学習に使う設定が初期値でオン。「すべての人のためにモデルを改善する」をオフにする手順、一時チャット、メモリ、プランの違い(2026-11-28)
 - [安全な日記アプリの選び方 ― iPhone で自分で確かめる 5 つのこと](https://linernotes.aves.ltd/safe-diary-app/): App Store の「App のプライバシー」と iPhone の「App プライバシーレポート」の見方、プライバシーポリシーで読む 5 つの点(2026-11-28)
+- [読みもの(記事の一覧)](https://linernotes.aves.ltd/guides/): 日記の書き方・ジャーナリング、日記アプリの選び方、体と声の記録、プライバシーの 4 つのまとまりの記事一覧
+- [日記の書き方と、続けるコツ](https://linernotes.aves.ltd/how-to-keep-a-diary/): 書くことがない日に使える型(3 行日記・感謝・寝る前の書き出し・写真・質問)と、続ける 5 つのコツ。気持ちを書き出す効果は小さいと研究のまとめ(2026-11-28)
+- [ジャーナリングのやり方](https://linernotes.aves.ltd/journaling/): エクスプレッシブ・ライティング、感謝、なりたい自分、寝る前の To-Do の 4 つのやり方と、研究で分かっている効果と限界(2026-11-28)
+- [HRV(心拍変動)とは](https://linernotes.aves.ltd/hrv/): 心拍の間隔のゆらぎ。RMSSD と SDNN、日ごとのばらつき、お酒やストレスとの関係、自分の普段と比べる見方(2026-11-28)
 - [開発ノート一覧](https://linernotes.aves.ltd/blog/) / [Engineering notes](https://linernotes.aves.ltd/en/blog/): Liner Notes を作る中で測った数字と直したこと(2026-11-06)
   - [iOS のバックグラウンドで音声を処理するなら Neural Engine を使う](https://linernotes.aves.ltd/blog/background-neural-engine/) / [EN](https://linernotes.aves.ltd/en/blog/background-neural-engine/): バックグラウンドでは CPU の処理だけが12〜21倍遅く、Neural Engine は2倍以内
   - [ベンチマークだけで音声認識を選ぶと危ない](https://linernotes.aves.ltd/blog/asr-benchmark/) / [EN](https://linernotes.aves.ltd/en/blog/asr-benchmark/): 読み上げと会話で Apple と Parakeet の順位が逆になる
