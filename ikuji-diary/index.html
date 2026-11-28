@@ -86,7 +86,15 @@
    "name": "家族の会話も残せますか?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "残せます。「話してメモ」で録ると、家族の会話が iPhone の中で文字になり、話し手ごとに分かれます。家族の声に一度名前を付けると、iPhone がその声を覚え、次からは誰が話したかを見分けます。声の登録も書き起こしも iPhone の中だけで行います。会話の記録は Pro の機能です。"
+    "text": "残せます。「話してメモ」で録ると、家族の会話が iPhone の中で文字になり、話し手ごとに分かれます。家族の声に一度名前を付けると、iPhone がその声を覚え、次からは誰が話したかを見分けます。声の登録も書き起こしも iPhone の中だけで行います。会話の記録は定期購読の機能です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "上の子や、大きくなった子どもの記録にも使えますか?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "使えます。年齢を決めた育児記録ではなく日記なので、保育園の送り迎えや習い事、家族で話したことまで、子どもが大きくなっても同じように残せます。"
    }
   },
   {
@@ -102,7 +110,7 @@
    "name": "無料で使えますか?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "毎日の日記と自動の記録は無料です。会話の記録などは Pro の機能です。"
+    "text": "毎日の日記の下書き、自動の記録、書き出しは無料で、朝の一筆も週に一度届きます。会話の記録・毎朝の一筆・週の手紙・その日の絵と曲は定期購読(月額 ¥600、または年額 ¥5,000)の機能です。使いはじめてから 3 回目の朝まで(最長 7 日)は、カード登録なしで試せます。"
    }
   }
  ]
@@ -358,6 +366,16 @@ table.cmp tr:first-child td,table.cmp tr:first-child th{background:rgba(201,143,
 .shots figure{width:min(240px,44vw)}
 .shots img{width:100%;height:auto;border-radius:22px;border:1px solid var(--hairline)}
 .shots figcaption{margin-top:10px;font-size:12px;color:var(--latte);text-align:center}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,20px);max-width:900px;margin:40px auto 0}
+.flow .type{position:relative}
+.flow .tag{display:inline-block;font-size:11px;letter-spacing:.12em;color:var(--copper-l);border:1px solid var(--hairline);border-radius:99px;padding:2px 10px;margin-bottom:10px}
+.flow ul{margin-top:10px;padding-left:1.1em;font-size:12.5px;color:var(--latte)}
+@media (max-width:760px){.flow{grid-template-columns:1fr}}
+table.price{border-collapse:collapse;width:100%;max-width:760px;margin:40px auto 0;font-size:13px}
+table.price th,table.price td{border-bottom:1px solid var(--hairline);padding:12px 10px;text-align:left;vertical-align:top}
+table.price thead th{color:var(--copper-l);font-weight:500;letter-spacing:.06em}
+table.price td.c{text-align:center;color:var(--cream);white-space:nowrap}
+table.price tbody th{font-weight:400;color:var(--cream)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,20px);max-width:760px;margin:40px auto 0}
 @media (max-width:640px){.two{grid-template-columns:1fr}}
 </style>
@@ -430,7 +448,7 @@ table.cmp tr:first-child td,table.cmp tr:first-child th{background:rgba(201,143,
     <p class="label">Family</p>
     <h2>家族の声を覚えて、会話も日記に</h2>
     <div class="prose reveal">
-      <p>夕食どきに「話してメモ」で録れば、家族の会話が iPhone の中で文字になり、話し手ごとに分かれます。家族の声に一度名前を付けると、iPhone がその声を覚えて、次からは誰が話したかを見分けます。声の登録も書き起こしも、この iPhone の中だけで行います。</p>
+      <p>夕食どきに「話してメモ」で録れば、家族の会話が iPhone の中で文字になり、話し手ごとに分かれます。家族の声に一度名前を付けると、iPhone がその声を覚えて、次からは誰が話したかを見分けます。声の登録も書き起こしも、この iPhone の中だけで行います。声の特徴は、話し手を見分けるための数字として残り、名前を付けていない人の声の特徴は最長 90 日で消えます。録るときは、その場の家族にひと言伝えてから使ってください。</p>
       <p>話したことは話題ごとにまとまり、その日の日記の下書きに入ります。記録は iPhone に保存され、アカウントは要りません。Markdown の書き出しと完全なバックアップで、何年分でも自分で持ち出せます。</p>
     </div>
     <div class="shots reveal">
@@ -438,6 +456,39 @@ table.cmp tr:first-child td,table.cmp tr:first-child th{background:rgba(201,143,
       <figure><img src="../assets/ikuji-transcript.png" alt="会話の書き起こし。自分・美咲・ゆいと、話し手ごとに名前がついている" loading="lazy" width="519" height="1130"><figcaption>覚えた声で、誰が話したかを見分ける</figcaption></figure>
     </div>
     <p class="tablenote" style="text-align:center">画面は見本のデータです。</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="label">Privacy</p>
+    <h2>声は、iPhone の外に送らない</h2>
+    <div class="prose reveal"><p>アカウントは要りません。日記や会話を、開発者のサーバーに保存することもありません。AI で文章や絵を作る場所は、設定の「AI の経路」で選べます。</p></div>
+    <div class="flow reveal">
+      <div class="type"><span class="tag">iPhone の中だけ</span><h3>声と、その日の記録</h3><ul><li>録音と書き起こし</li><li>家族の声の聞き分け</li><li>写真・場所・予定・体の記録</li><li>日記と検索</li></ul><p style="margin-top:10px;font-size:12px;color:var(--latte)">録音は文字にしたあと消えます。</p></div>
+      <div class="type"><span class="tag">Apple のクラウド</span><h3>文章を整えるとき</h3><ul><li>日記の下書きを整える</li><li>会話の要約</li><li>毎朝の一筆</li></ul><p style="margin-top:10px;font-size:12px;color:var(--latte)">iCloud と同じ Apple の Private Cloud Compute で作ります。Apple によれば、送った文章は保存されず、Apple も読めません。</p></div>
+      <div class="type"><span class="tag">OpenAI(選んだときだけ)</span><h3>絵と曲がほしいとき</h3><ul><li>その日の一枚(絵)</li><li>今夜の一枚(曲)の提案</li><li>週の手紙</li></ul><p style="margin-top:10px;font-size:12px;color:var(--latte)">定期購読中とお試しの間だけ、同意のうえで使います。学習には使われません。会話の書き起こしは送りません。</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="label">Pricing</p>
+    <h2>無料でできること、定期購読でできること</h2>
+    <table class="price reveal">
+      <thead><tr><th></th><th style="text-align:center">無料</th><th style="text-align:center">定期購読</th></tr></thead>
+      <tbody>
+        <tr><th>毎日の日記の下書きと整え</th><td class="c">○</td><td class="c">○</td></tr>
+        <tr><th>自動の記録・一日の時間軸・メモ</th><td class="c">○</td><td class="c">○</td></tr>
+        <tr><th>1年前の今日・検索・書き出し</th><td class="c">○</td><td class="c">○</td></tr>
+        <tr><th>朝の一筆</th><td class="c">週に 1 回</td><td class="c">毎朝</td></tr>
+        <tr><th>会話の記録(家族の声の聞き分け)</th><td class="c">—</td><td class="c">○</td></tr>
+        <tr><th>週の手紙・その日の一枚(絵)・今夜の一枚(曲)</th><td class="c">—</td><td class="c">○</td></tr>
+        <tr><th>料金</th><td class="c">¥0</td><td class="c">月額 ¥600<br>年額 ¥5,000</td></tr>
+      </tbody>
+    </table>
+    <p class="tablenote" style="max-width:760px;margin-left:auto;margin-right:auto">使いはじめてから 3 回目の朝まで(最長 7 日)は、カード登録なしで定期購読の機能を試せます。年額を App Store で申し込むと、最初の 7 日間は無料です。今夜の一枚の曲を最後まで聴くには、Apple Music の契約が別に必要です。</p>
   </div>
 </section>
 
@@ -462,7 +513,11 @@ table.cmp tr:first-child td,table.cmp tr:first-child th{background:rgba(201,143,
       </details>
       <details>
         <summary>家族の会話も残せますか?</summary>
-        <p>残せます。「話してメモ」で録ると、家族の会話が iPhone の中で文字になり、話し手ごとに分かれます。家族の声に一度名前を付けると、iPhone がその声を覚え、次からは誰が話したかを見分けます。声の登録も書き起こしも iPhone の中だけで行います。会話の記録は Pro の機能です。</p>
+        <p>残せます。「話してメモ」で録ると、家族の会話が iPhone の中で文字になり、話し手ごとに分かれます。家族の声に一度名前を付けると、iPhone がその声を覚え、次からは誰が話したかを見分けます。声の登録も書き起こしも iPhone の中だけで行います。会話の記録は定期購読の機能です。</p>
+      </details>
+      <details>
+        <summary>上の子や、大きくなった子どもの記録にも使えますか?</summary>
+        <p>使えます。年齢を決めた育児記録ではなく日記なので、保育園の送り迎えや習い事、家族で話したことまで、子どもが大きくなっても同じように残せます。</p>
       </details>
       <details>
         <summary>写真や記録はどこに保存されますか?</summary>
@@ -470,7 +525,7 @@ table.cmp tr:first-child td,table.cmp tr:first-child th{background:rgba(201,143,
       </details>
       <details>
         <summary>無料で使えますか?</summary>
-        <p>毎日の日記と自動の記録は無料です。会話の記録などは Pro の機能です。</p>
+        <p>毎日の日記の下書き、自動の記録、書き出しは無料で、朝の一筆も週に一度届きます。会話の記録・毎朝の一筆・週の手紙・その日の絵と曲は定期購読(月額 ¥600、または年額 ¥5,000)の機能です。使いはじめてから 3 回目の朝まで(最長 7 日)は、カード登録なしで試せます。</p>
       </details>
     </div>
     <p class="prose" style="text-align:center">ほかの日記アプリとの違いは <a href="../ai-diary-apps/" style="color:var(--copper-l)">日記アプリ おすすめ比較 2026</a>、振り返りの機能は <a href="../10-year-diary/" style="color:var(--copper-l)">10年日記を、アプリで</a> にまとめています。</p>
