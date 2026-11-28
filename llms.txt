@@ -25,6 +25,7 @@
 - [日本語トップ](https://linernotes.aves.ltd/): 機能・料金・よくある質問
 - [日記アプリ おすすめ比較 2026（iPhone の AI日記アプリ 8 つ）](https://linernotes.aves.ltd/ai-diary-apps/): muute・マイモリ・Awarefy・Apple ジャーナル・Day One・Rosebud・話すだけ日記・Liner Notes を、入力の仕方・AI の役割・記録の置き場所・無料の範囲・評価で比較(開発元による比較、出典は日本の App Store) / Comparison of 8 AI diary apps on the Japanese App Store (in Japanese)
 - [10年日記を、アプリで](https://linernotes.aves.ltd/10-year-diary/): 1年前の今日、同じテーマの日、Atlas(人と話題の図と時系列)、体のサイン(心拍・HRV・睡眠・歩数・声を 1 年の幅で)、Obsidian 向け Markdown の書き出し(体の記録の表つき)
+- [育児日記を、声と写真で](https://linernotes.aves.ltd/ikuji-diary/): 写真と一日の記録から下書き、抱っこしながら「話してメモ」で 1 分話すだけで気持ちを残す。家族の声を iPhone の中で覚えて話し手を見分ける。授乳やおむつの数字の記録アプリではない
 - [開発ノート一覧](https://linernotes.aves.ltd/blog/) / [Engineering notes](https://linernotes.aves.ltd/en/blog/): Liner Notes を作る中で測った数字と直したこと(2026-11-06)
   - [iOS のバックグラウンドで音声を処理するなら Neural Engine を使う](https://linernotes.aves.ltd/blog/background-neural-engine/) / [EN](https://linernotes.aves.ltd/en/blog/background-neural-engine/): バックグラウンドでは CPU の処理だけが12〜21倍遅く、Neural Engine は2倍以内
   - [ベンチマークだけで音声認識を選ぶと危ない](https://linernotes.aves.ltd/blog/asr-benchmark/) / [EN](https://linernotes.aves.ltd/en/blog/asr-benchmark/): 読み上げと会話で Apple と Parakeet の順位が逆になる
