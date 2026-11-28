@@ -140,7 +140,7 @@ table.art td{white-space:normal;min-width:6.5em}
   <div class="wrap">
 <p>iPhone の日記アプリで使う音声認識モデルを選び直したとき、よく使われる読み上げ音声のベンチマークでは、Apple の音声認識が一番良く見えました。ところが、アプリが実際に扱う会話の音声で測り直すと、Apple の文字誤り率は今使っている Parakeet の約1.8倍でした。ベンチマークの数字だけで乗り換えていたら、文字起こしの品質が落ちるところでした。どう比べて、どこで間違えかけ、最終的に何を選んだかを、数字と一緒に書きます。</p>
 <h2>やりたかったこと</h2>
-<p>iPhone の中で会話を文字にする日記アプリ(Liner Notes)を作っています。文字起こしには NVIDIA の Parakeet の日本語モデルを、FluidAudio 経由の Core ML で使っていました。</p>
+<p>iPhone の中で会話を文字にする日記アプリ Liner Notes（ライナーノーツ）を作っています。文字起こしには NVIDIA の Parakeet の日本語モデルを、FluidAudio 経由の Core ML で使っていました。</p>
 <p>2026年10月に、Apple の音声認識(iOS の SpeechTranscriber)、Mistral の Voxtral、IBM の Granite Speech がそろって日本語で使えるようになったので、乗り換える価値があるかを比べることにしました。条件は、iPhone の中で動くこと、録音後にバックグラウンドで処理できる速さであること、そして会話を正確に文字にできることです。</p>
 <h2>日本語の音声認識をどう評価するか</h2>
 <p>日本語は単語の区切りに空白がないので、英語で使う単語誤り率(WER)ではなく、文字単位の誤り率(CER)で比べるのが一般的です。正解の文と認識結果を文字単位で突き合わせ、置き換え、抜け、余計な文字の数を、正解の文字数で割ります。今回は両方を NFKC で正規化し、句読点、空白、記号を除いてから比べました。「三十分」と「30分」のような表記の違いも誤りに数えています。</p>
@@ -281,7 +281,7 @@ table.art td{white-space:normal;min-width:6.5em}
     <a href="../../blog/">開発ノート</a>
   </div>
   <div class="links">
-    <a href="../../">Liner Notes</a>
+    <a href="../../">Liner Notes（ライナーノーツ）</a>
     <a href="../../support.html">サポート</a>
     <a href="../../privacy.html">プライバシーポリシー</a>
     <a href="https://www.aves.ltd/" target="_blank" rel="noopener">運営会社</a>

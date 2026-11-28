@@ -140,7 +140,7 @@ table.art td{white-space:normal;min-width:6.5em}
   <div class="wrap">
 <p>日記の要約や朝の短い文章の生成を、OpenAI から Apple の Private Cloud Compute(PCC)に移しました。41日間の本番のログを数えると、614回のリクエストのうち65回(10.6%)が「不適切な内容の可能性」として断られ、59回(9.6%)が「短時間にリクエストしすぎ」で止められていました。断られたのは、普通の日記や会話の要約です。どんな失敗をして、どう作り直したかを書きます。</p>
 <h2>やりたかったこと</h2>
-<p>iPhone の中で会話を文字にする日記アプリ(Liner Notes)では、会話の要約、毎朝の短い文章(朝の一筆)、記録の題名、会話の話し手の役割を、言語モデルで作っています。最初は OpenAI の API を使っていました。</p>
+<p>iPhone の中で会話を文字にする日記アプリ Liner Notes（ライナーノーツ）では、会話の要約、毎朝の短い文章(朝の一筆)、記録の題名、会話の話し手の役割を、言語モデルで作っています。最初は OpenAI の API を使っていました。</p>
 <p>2026年9月末に、これらを PCC に移しました。PCC は、Apple が自社のサーバーで動かす言語モデルを、iOS の Foundation Models フレームワークから呼べる仕組みです。アプリ側の費用はかからず、リクエストの内容は Apple のサーバーに残りません。会話の内容を扱うアプリにとって、両方とも大きな利点です。</p>
 <h2>本番のログを数えてみた</h2>
 <p>要約が付かないメモがあることに気づき、本番のログ(自分の iPhone、41日分)を数えました。</p>
@@ -270,7 +270,7 @@ table.art td{white-space:normal;min-width:6.5em}
     <a href="../../blog/">開発ノート</a>
   </div>
   <div class="links">
-    <a href="../../">Liner Notes</a>
+    <a href="../../">Liner Notes（ライナーノーツ）</a>
     <a href="../../support.html">サポート</a>
     <a href="../../privacy.html">プライバシーポリシー</a>
     <a href="https://www.aves.ltd/" target="_blank" rel="noopener">運営会社</a>
