@@ -25,7 +25,7 @@
 - [日本語トップ](https://linernotes.aves.ltd/): 機能・料金・よくある質問
 - [日記アプリ おすすめ比較 2026（iPhone の AI日記アプリ 8 つ）](https://linernotes.aves.ltd/ai-diary-apps/): muute・マイモリ・Awarefy・Apple ジャーナル・Day One・Rosebud・話すだけ日記・Liner Notes を、入力の仕方・AI の役割・記録の置き場所・無料の範囲・評価で比較(開発元による比較、出典は日本の App Store) / Comparison of 8 AI diary apps on the Japanese App Store (in Japanese)
 - [10年日記を、アプリで](https://linernotes.aves.ltd/10-year-diary/): 1年前の今日、同じテーマの日、Atlas(人と話題の図と時系列)、体のサイン(心拍・HRV・睡眠・歩数・声を 1 年の幅で)、Obsidian 向け Markdown の書き出し(体の記録の表つき)
-- [育児日記を、声と写真で](https://linernotes.aves.ltd/ikuji-diary/): 写真と一日の記録から下書き、抱っこしながら「話してメモ」で 1 分話すだけで気持ちを残す。家族の声を iPhone の中で覚えて話し手を見分ける。授乳やおむつの数字の記録アプリではない
+- [育児日記を、声と写真で](https://linernotes.aves.ltd/ikuji-diary/): 写真と一日の記録から下書き、抱っこしながら「話してメモ」で 1 分話すだけで気持ちを残す。家族の声を iPhone の中で覚えて話し手を見分ける。ミルクの量なども話して残せて、自動のテーマと検索で見返せる。一日の時間軸に写真と場所が並ぶ
 - [AI日記アプリの危険性 ― 日記の本文は、どこへ送られているか](https://linernotes.aves.ltd/ai-diary-privacy/): AI日記アプリ 7 つ(muute・マイモリ・Awarefy・Rosebud・Day One・Apple ジャーナル・Liner Notes)の日記の保存先、送り先の AI 事業者、アカウントの要否を公開文書で比較(2026-11-28)
 - [音声日記・文字起こしアプリの録音は、どこで文字になるのか](https://linernotes.aves.ltd/voice-diary-privacy/): Audio Diary・Mori・Plaud・Notta・Otter・話すだけ日記・Liner Notes の録音の書き起こしの場所(端末内かクラウドか)と送り先を比較(2026-11-28)
 - [ChatGPT に日記を書いても大丈夫? 個人情報と学習の設定](https://linernotes.aves.ltd/chatgpt-diary/): 個人向け ChatGPT は学習に使う設定が初期値でオン。「すべての人のためにモデルを改善する」をオフにする手順、一時チャット、メモリ、プランの違い(2026-11-28)
